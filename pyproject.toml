@@ -1,0 +1,2 @@
+[project.scripts]
+my-tool = "my_package.main:main"
